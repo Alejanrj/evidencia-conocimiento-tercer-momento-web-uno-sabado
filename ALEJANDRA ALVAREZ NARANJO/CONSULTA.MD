@@ -58,11 +58,6 @@ la estructura es problematica para la legibilidad en los callbacks porque se van
 **Codigos (300-399):** Redirecciones (Redirection) -> Indican que la solicitud fue recibida, pero el cliente necesita realizar otra acción para completarla, usualmente seguir una nueva URL.
 **Codigos (400-499):** Errores del Cliente (Client Errors) ->Indican que hubo un problema en la solicitud enviada por el cliente (navegador, app, etc.) que impidió que el servidor la procesara correctamente.
  **Codigos (500-599):** Errores del Servidor (Server Errors) -> Estos códigos indican que el servidor falló al procesar una solicitud válida, aunque el cliente no tiene la culpa.
- 
-
-
-
-
 
 ---
 
@@ -71,7 +66,14 @@ la estructura es problematica para la legibilidad en los callbacks porque se van
 * **4.1.** ¿Qué es una **Promesa (`Promise`)** en JavaScript? Describe detalladamente sus tres estados posibles: `pending`, `fulfilled` y `rejected`.
 * **4.2.** ¿Cómo resuelven las promesas el problema del "Callback Hell"? Explica el papel que juegan los métodos `.then()`, `.catch()` y `.finally()` en el manejo de una promesa.
 
-**[ESPACIO PARA TU RESPUESTA 4]**
+**[4.1: en JavaScript es un objeto especial que representa el resultado eventual (futuro) de una operación asíncrona.]**
+pending: La promesa aún está en curso
+fulfilled: La operación terminó correctamente
+rejected: La operación falló
+[4.2: ocurre cuando encadenas muchos callbacks anidados, haciendo que el código sea difícil de leer, mantener y depurar.
+.then()	Procesar el resultado exitoso
+.catch() Manejar errores
+.finally() Ejecutar código independientemente] 
 
 ---
 
