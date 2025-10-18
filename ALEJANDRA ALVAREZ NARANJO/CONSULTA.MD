@@ -83,4 +83,28 @@ rejected: La operación falló
 * **5.2.** A menudo se dice que `async/await` es "azúcar sintáctico" sobre las Promesas. ¿Qué significa esta afirmación? Explícalo con tus palabras.
 * **5.3.** Tomando como base el código que creaste para la pregunta 4.3, reescríbelo utilizando la sintaxis `async/await` y un bloque `try...catch` para manejar tanto el caso de éxito como el de error.
 
-**[ESPACIO PARA TU RESPUESTA 5]**
+**[5.1: async: es una palabra clave que se coloca antes de una función para convertirla en una función asíncrona. Esto significa que esa función siempre devuelve una promesa, incluso si dentro no hay código explícito que retorne una promesa.
+await: solo puede usarse dentro de funciones async.
+Pausa la ejecución de la función hasta que una promesa se resuelva o rechace
+Cuando usas .then() y .catch(), aunque mejoran respecto a callbacks anidados, el código sigue siendo un poco más difícil de leer y mantener cuando hay muchas operaciones secuenciales o dependientes. ]**
+[5.2: Es un término que usamos en programación para describir una forma más sencilla y cómoda de escribir código que en realidad hace lo mismo.]
+[5.3: 
+const promesa = new Promise((resolve, reject) => {
+  setTimeout(() => {
+    const exito = Math.random() > 0.5;
+    if (exito) {
+      resolve("Éxito");
+    } else {
+      reject("Fallo");
+    }
+  }, 1000);
+});
+
+promesa
+  .then(resultado => {
+    console.log("Cumplida:", resultado);
+  })
+  .catch(error => {
+    console.error("Rechazada:", error);
+  });
+]
