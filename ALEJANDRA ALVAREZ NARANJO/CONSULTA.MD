@@ -47,7 +47,22 @@ la estructura es problematica para la legibilidad en los callbacks porque se van
     * **Codigos (400-499):** ¿Cuál es su propósito general?, ¿Qué indican este tipo de respuestas?
     * **Codigos (500-599):** ¿Cuál es su propósito general?, ¿Qué indican este tipo de respuestas?
 
-**[ESPACIO PARA TU RESPUESTA 3]**
+**[3.1: Las APIs es un intermediario que nos permite que dos aplicaciones de software se comuniquen entre si ]**
+**[3.2: es una interfaz de programación de aplicaciones que sigue los principios de la arquitectura Transferencia de Estado Representacional (REST) para permitir la comunicación entre diferentes sistemas. Sus principales caracteristicas son: Cliente-Servidor separación clara entre el cliente (quien consume la API) y el servidor (quien la provee), Cada solicitud del cliente debe contener toda la información necesaria, El servidor no guarda el estado entre peticiones, Uso de métodos HTTP, Interfaz uniforme, Cacheable]
+[3.3:  Un endpoint es una URL específica dentro de una API a la que se puede hacer una solicitud para acceder o manipular ciertos datos o recurso, es como una puerta de entrada a una parte concreta de la información que la API ofrece. 
+/character/2 → es el endpoint específico
+ que informacion esperaria obtener -> recibir un objeto JSON con los datos detallados]
+[3.4: Permiten probar, enviar y analizar solicitudes HTTP a APIs de forma rápida y sencilla, sin necesidad de escribir código desde el inicio.]
+3.5: **Codigos (100-199):**Informativos (Informational responses) ->Estos códigos indican que el servidor recibió la solicitud y el proceso continúa, pero todavía no hay una respuesta final. Se usan principalmente en comunicaciones complejas o protocolos especiales.
+**Codigos (200-299):** Éxito (Success)->Estos códigos indican que la solicitud del cliente fue recibida, entendida y procesada correctamente por el servidor.
+**Codigos (300-399):** Redirecciones (Redirection) -> Indican que la solicitud fue recibida, pero el cliente necesita realizar otra acción para completarla, usualmente seguir una nueva URL.
+**Codigos (400-499):** Errores del Cliente (Client Errors) ->Indican que hubo un problema en la solicitud enviada por el cliente (navegador, app, etc.) que impidió que el servidor la procesara correctamente.
+ **Codigos (500-599):** Errores del Servidor (Server Errors) -> Estos códigos indican que el servidor falló al procesar una solicitud válida, aunque el cliente no tiene la culpa.
+ 
+
+
+
+
 
 ---
 
