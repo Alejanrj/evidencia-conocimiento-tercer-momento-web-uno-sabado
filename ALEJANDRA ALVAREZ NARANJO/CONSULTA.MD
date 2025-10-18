@@ -21,7 +21,16 @@ condicionInfinita (); **
 * **2.1.** ¿Qué es un **"callback"** en JavaScript? Explica con tus propias palabras para qué se utilizaban principalmente en el contexto asíncrono.
 * **2.2.** Investiga en internet sobre el término **"Callback Hell"** o **"Pyramid of Doom"**. Pega un ejemplo de código que lo ilustre y explica por qué esa estructura es problemática para la legibilidad y el mantenimiento del código a largo plazo.
 
-**[ESPACIO PARA TU RESPUESTA 2]**
+**[2.1: Los callbacks nos permiten manejar el resultado de tareas asíncronas una vez que han terminado. En lugar de intentar devolver un valor de inmediato]**
+**2.2: funcion1(function() {
+  funcion2(function() {
+    funcion3(function() {
+      console.log("Todas las funciones terminadas");
+    });
+  });
+}); 
+la estructura es problematica para la legibilidad en los callbacks porque se van anidando y el código se vuelve difícil de leer y mantener.
+
 
 ---
 
